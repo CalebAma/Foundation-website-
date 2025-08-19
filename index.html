@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Amartey Foundation</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom styles for smooth scroll and active nav links */
+        .nav-link.active {
+            font-weight: 600;
+            color: #4F46E5; /* Tailwind indigo-600 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600 rounded-md p-2">
+                <span class="bg-indigo-100 px-3 py-1 rounded-full">Foundation</span>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+
+            <!-- Desktop Navigation -->
+            <nav id="main-nav" class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Home</a>
+                <a href="#about" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">About Us</a>
+                <a href="#mission" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Mission</a>
+                <a href="#programs" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Programs</a>
+                <a href="#team" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Our Team</a>
+                <a href="#contact" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Contact</a>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu (initially hidden) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 py-2 shadow-lg rounded-md mx-4">
+            <a href="#home" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Home</a>
+            <a href="#about" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">About Us</a>
+            <a href="#mission" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Mission</a>
+            <a href="#programs" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Programs</a>
+            <a href="#team" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Our Team</a>
+            <a href="#contact" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-indigo-500 to-blue-600 text-white py-20 md:py-32 flex items-center justify-center min-h-screen-75 rounded-b-xl overflow-hidden shadow-xl">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6 animate-fade-in-down drop-shadow-lg">
+                Empowering Communities, Building Futures
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 opacity-90 max-w-3xl mx-auto animate-fade-in-up drop-shadow-md">
+                Dedicated to creating lasting positive change through education, health, and sustainable development.
+            </p>
+            <a href="#programs" class="inline-block bg-white text-indigo-700 hover:bg-gray-100 transition duration-300 ease-in-out font-bold py-3 px-8 rounded-full shadow-lg text-lg transform hover:scale-105 animate-bounce-once">
+                Explore Our Work
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 md:py-24 bg-white rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2">
+                <img src="https://placehold.co/600x400/4F46E5/FFFFFF?text=Our+Community" alt="Community Image" class="rounded-xl shadow-lg transform transition duration-500 hover:scale-105">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2 inline-block">About Our Foundation</h2>
+                <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                    The Amartey Foundation was established in 2025 with a profound commitment to fostering positive change in underserved communities. We believe that every individual deserves access to opportunities that enable them to thrive. Our journey began with a small team of passionate individuals united by a common vision.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Over the years, we've grown into a robust organization, partnering with local leaders, volunteers, and other NGOs to implement impactful programs. Our approach is holistic, addressing the root causes of challenges and building sustainable solutions that empower communities from within.
+                </p>
+                <a href="#contact" class="inline-block mt-6 bg-indigo-600 text-white hover:bg-indigo-700 transition duration-300 ease-in-out font-bold py-3 px-6 rounded-lg shadow-md transform hover:scale-105">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section id="mission" class="py-16 md:py-24 bg-gradient-to-br from-indigo-50 to-blue-100 rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12 border-b-4 border-indigo-500 pb-2 inline-block">Our Mission & Vision</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Mission Card -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-indigo-200 transform transition duration-500 hover:scale-105 hover:shadow-xl">
+                    <div class="flex justify-center mb-6">
+                        <svg class="w-16 h-16 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.007 12.007 0 002.94 12c0 4.97 3.567 9.157 8.542 9.876V12h-3.414l.872-.872A1.996 1.996 0 017.586 10H10V7.586a2 2 0 012.586-1.932l.872.872V10h3.414c.997 0 1.947-.417 2.618-1.128l-.872-.872A1.996 1.996 0 0118 7.586V10h2.414a2 2 0 011.932 2.586l-.872.872H18v3.414c0 .997.417 1.947 1.128 2.618l.872.872A1.996 1.996 0 0120.414 18H18V14.586A2 2 0 0116.068 12H13.593c-.671.711-1.128 1.661-1.128 2.618V18h-3.414A2 2 0 017.586 16.068l-.872-.872H4.94A11.955 11.955 0 012.94 12c0-4.97 3.567-9.157 8.542-9.876V12h-3.414z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-4">Our Mission</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        To empower individuals and communities through innovative programs in education, health, and sustainable development, fostering self-reliance and dignity.
+                    </p>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-indigo-200 transform transition duration-500 hover:scale-105 hover:shadow-xl">
+                    <div class="flex justify-center mb-6">
+                        <svg class="w-16 h-16 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-4">Our Vision</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        A world where every person has the opportunity to reach their full potential and contribute to a just and equitable society.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-16 md:py-24 bg-white rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12 border-b-4 border-indigo-500 pb-2 inline-block">Our Programs & Initiatives</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Program Card 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md border border-gray-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/400x250/6366F1/FFFFFF?text=Education" alt="Education Program" class="rounded-lg mb-4">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-3">Education for All</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Providing access to quality education, scholarships, and learning resources for underprivileged children and youth.
+                    </p>
+                </div>
+                <!-- Program Card 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md border border-gray-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/400x250/6366F1/FFFFFF?text=Health" alt="Health Program" class="rounded-lg mb-4">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-3">Community Health Outreach</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Delivering essential healthcare services, health education, and medical supplies to remote areas.
+                    </p>
+                </div>
+                <!-- Program Card 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md border border-gray-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/400x250/6366F1/FFFFFF?text=Sustainability" alt="Sustainability Program" class="rounded-lg mb-4">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-3">Sustainable Livelihoods</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Empowering communities with vocational training, entrepreneurship support, and sustainable agricultural practices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section id="team" class="py-16 md:py-24 bg-gradient-to-br from-indigo-50 to-blue-100 rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12 border-b-4 border-indigo-500 pb-2 inline-block">Meet Our Dedicated Team</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-indigo-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/150x150/4F46E5/FFFFFF?text=Daniel" alt="Team Member John Doe" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-indigo-300">
+                    <h3 class="text-xl font-semibold text-gray-800">DANIEL AMARTEY AMARH</h3>
+                    <p class="text-indigo-600 mb-2">Founder & CEO</p>
+                    <p class="text-gray-600 text-sm">Passionate about community development and strategic partnerships.</p>
+                </div>
+                <!-- Team Member 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-indigo-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/150x150/4F46E5/FFFFFF?text=Ellen" alt="Team Member Ellen Hughes Amarh" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-indigo-300">
+                    <h3 class="text-xl font-semibold text-gray-800">ELLEN HUGHES AMARH</h3>
+                    <p class="text-indigo-600 mb-2">Programs Director</p>
+                    <p class="text-gray-600 text-sm">Oversees all program implementations and community engagement.</p>
+                </div>
+                <!-- Team Member 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-indigo-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/150x150/4F46E5/FFFFFF?text=Caleb" alt="Team Member Alice Johnson" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-indigo-300">
+                    <h3 class="text-xl font-semibold text-gray-800">CALEB AMARTEY AMARH</h3>
+                    <p class="text-indigo-600 mb-2">Volunteer Coordinator</p>
+                    <p class="text-gray-600 text-sm">Manages our dedicated network of volunteers worldwide.</p>
+                </div>
+                <!-- Team Member 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-indigo-200 transform transition duration-300 hover:scale-105 hover:shadow-lg">
+                    <img src="https://placehold.co/150x150/4F46E5/FFFFFF?text=Litgjhep" alt="Team Member Bob Williams" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-indigo-300">
+                    <h3 class="text-xl font-semibold text-gray-800">LITGJHEP NAA TELEY AMARH</h3>
+                    <p class="text-indigo-600 mb-2">Community Outreach Lead</p>
+                    <p class="text-gray-600 text-sm">Connects with local communities to understand their needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-white rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12 border-b-4 border-indigo-500 pb-2 inline-block">Get In Touch</h2>
+
+            <div class="max-w-xl mx-auto">
+                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                    We'd love to hear from you! Whether you have a question, want to volunteer, or are interested in partnering, please reach out.
+                </p>
+
+                <form class="space-y-6">
+                    <div>
+                        <input type="text" id="name" name="name" placeholder="Your Name" class="w-full px-5 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200" required>
+                    </div>
+                    <div>
+                        <input type="email" id="email" name="email" placeholder="Your Email" class="w-full px-5 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200" required>
+                    </div>
+                    <div>
+                        <textarea id="message" name="message" rows="6" placeholder="Your Message" class="w-full px-5 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-indigo-700 transition duration-300 ease-in-out transform hover:scale-105">
+                        Send Message
+                    </button>
+                </form>
+
+                <div class="mt-10 text-lg text-gray-700">
+                    <p class="flex items-center justify-center mb-2">
+                        <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.615 15.34L18 15.685V18a2 2 0 01-2 2H8a2 2 0 01-2-2v-2.315l.385-.34A1 1 0 006.59 14H6a2 2 0 01-2-2V8a2 2 0 012-2h12a2 2 0 012 2v4a2 2 0 01-2 2h-.41a1 1 0 00-.615.34z"></path></svg>
+                        [Address: CAPE COAST]
+                    </p>
+                    <p class="flex items-center justify-center mb-2">
+                        <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.928-4.997a2 2 0 012.144 0L21 8m-2 2l-7 4.5V21m0-11.5l-7-4.5M3 12a9 9 0 1118 0M7 7l5-3 5 3"></path></svg>
+                        [Email: amarhcalebamartey@gmail.com]
+                    </p>
+                    <p class="flex items-center justify-center">
+                        <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5zM7 7h10v10H7V7z"></path></svg>
+                        [Phone: +233 20 945 8534]
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-8 rounded-t-xl shadow-inner">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <a href="#" class="text-3xl font-bold text-white mb-4 md:mb-0">
+                    <span class="bg-indigo-600 px-4 py-2 rounded-full">Foundation</span>
+                </a>
+                <nav class="flex space-x-6">
+                    <a href="#home" class="hover:text-white transition duration-200">Home</a>
+                    <a href="#about" class="hover:text-white transition duration-200">About</a>
+                    <a href="#programs" class="hover:text-white transition duration-200">Programs</a>
+                    <a href="#contact" class="hover:text-white transition duration-200">Contact</a>
+                </nav>
+            </div>
+            <p class="text-sm">&copy; 2025 The Amartey Foundation. All rights reserved.MADE CALEB AMARTEY AMARH</p>
+            <div class="flex justify-center space-x-6 mt-6">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-200">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.247 0-1.637.777-1.637 1.562V12h2.773l-.443 2.89h-2.33V22C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-200">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12.001 22.18c-3.23.0-5.26-.95-7.46-2.58a12.18 12.18 0 01-3.15-4.44C.3 12.87.3 10.33.3 8.35c.0-2.0.12-3.66 1.25-5.32.74-1.07 1.84-2 3.06-2.61.9-.45 1.76-.7 2.62-.8C8.82.0 9.77.0 11.2.0h.8c1.44.0 2.38.0 3.2.14.86.13 1.73.38 2.63.83 1.2.56 2.3 1.48 3.06 2.55 1.14 1.66 1.25 3.32 1.25 5.32.0 1.98.0 4.52-.3 6.8-.28 2.27-.85 4.3-3.15 6.01-2.2 1.6-4.22 2.55-7.45 2.58zM12.001 20.3c3.08.0 4.9-.8 6.74-2.12 2.1-1.5 2.56-3.3 2.76-5.46.22-2.18.22-4.14.22-5.72.0-1.58-.08-2.57-.65-3.32-.47-.6-1.1-1.0-1.8-1.3-.5-.2-1-.3-1.4-.4-.5-.1-1.2-.1-2.6-.1h-.8c-1.4 0-2.1.0-2.6.1-.4.0-1.0.1-1.4.4-.7.3-1.3.7-1.8 1.3-.57.75-.65 1.74-.65 3.32.0 1.58.0 3.54.22 5.72.2 2.16.66 3.96 2.76 5.46 1.84 1.32 3.66 2.12 6.74 2.12z" />
+                        <circle cx="12" cy="12" r="3" />
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-200">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.47-4.283 4.112 4.112 0 001.27 5.462 4.086 4.086 0 01-1.858-.513c-.045 1.9 1.318 3.682 3.29 4.075a4.05 4.05 0 01-1.856.07 4.108 4.108 0 003.831 2.872A8.205 8.205 0 012 18.085a11.653 11.653 0 006.29 2.166z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Highlight active navigation link on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - sectionHeight / 3) { // Adjust offset for better timing
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Initial active link setting (for when page loads at top)
+        if (window.location.hash) {
+            const initialHash = window.location.hash.substring(1);
+            const initialLink = document.querySelector(`.nav-link[href="#${initialHash}"]`);
+            if (initialLink) {
+                initialLink.classList.add('active');
+            }
+        } else {
+            document.querySelector('.nav-link[href="#home"]').classList.add('active');
+        }
+    </script>
+</body>
+</html>
