@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal • The Amartey Foundation</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    @media print {
+      .print-hidden { display: none !important; }
+      body { background: #ffffff; }
+      html, body { height: auto; }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen">
+  <!-- Header -->
+  <header class="print-hidden bg-white shadow-sm sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="index.html" class="inline-flex items-center gap-3">
+        <img src="logo.png" alt="Logo" class="w-8 h-8 rounded" />
+        <span class="text-xl font-bold text-indigo-700">Student Portal</span>
+      </a>
+      <div class="hidden md:flex items-center gap-3">
+        <button id="logout-button" class="hidden bg-red-50 text-red-700 hover:bg-red-100 border border-red-200 px-4 py-2 rounded-lg text-sm font-medium">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Login View -->
+    <section id="login-view" class="max-w-md mx-auto">
+      <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+        <h1 class="text-2xl font-bold text-gray-900 mb-2">Welcome back</h1>
+        <p class="text-gray-600 mb-6">Sign in with your Student ID to access your dashboard.</p>
+        <form id="login-form" class="space-y-5">
+          <div>
+            <label for="studentId" class="block text-sm font-medium text-gray-700 mb-1">Student ID</label>
+            <input id="studentId" name="studentId" type="text" required placeholder="e.g. S123456"
+                   class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+            <input id="password" name="password" type="password" required placeholder="••••••••"
+                   class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+          </div>
+          <p id="login-error" class="hidden text-sm text-red-600"></p>
+          <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2.5 rounded-lg">
+            Sign in
+          </button>
+        </form>
+        <div class="mt-6 text-sm text-gray-600">
+          <p class="font-semibold">Demo accounts</p>
+          <ul class="list-disc pl-5">
+            <li>S123456 / password123</li>
+            <li>S654321 / mypassword</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- App View -->
+    <section id="app-view" class="hidden">
+      <!-- Topbar -->
+      <div class="print-hidden flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900">Hello, <span id="student-name"></span></h2>
+          <p class="text-gray-600 text-sm">Program: <span id="student-program"></span> • Level <span id="student-level"></span></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="nav-dashboard" data-target="dashboard" class="portal-nav-item bg-indigo-50 text-indigo-700 hover:bg-indigo-100 px-3 py-2 rounded-lg text-sm font-medium">Dashboard</button>
+          <button id="nav-results" data-target="results" class="portal-nav-item bg-white border border-gray-200 hover:bg-gray-50 px-3 py-2 rounded-lg text-sm font-medium">Results</button>
+          <button id="nav-profile" data-target="profile" class="portal-nav-item bg-white border border-gray-200 hover:bg-gray-50 px-3 py-2 rounded-lg text-sm font-medium">Profile</button>
+          <button id="nav-registration" data-target="registration" class="portal-nav-item bg-white border border-gray-200 hover:bg-gray-50 px-3 py-2 rounded-lg text-sm font-medium">Registration</button>
+          <button id="nav-payments" data-target="payments" class="portal-nav-item bg-white border border-gray-200 hover:bg-gray-50 px-3 py-2 rounded-lg text-sm font-medium">Payments</button>
+          <button id="logout-button-2" class="bg-red-50 text-red-700 hover:bg-red-100 border border-red-200 px-3 py-2 rounded-lg text-sm font-medium">Logout</button>
+        </div>
+      </div>
+
+      <!-- Views -->
+      <div class="space-y-8">
+        <!-- Dashboard -->
+        <section id="dashboard-view" class="">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <p class="text-gray-600 text-sm">Cumulative GPA</p>
+              <p id="cgpa" class="text-3xl font-extrabold mt-1">0.00</p>
+            </div>
+            <div class="bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <p class="text-gray-600 text-sm">Total Credits Earned</p>
+              <p id="total-credits" class="text-3xl font-extrabold mt-1">0</p>
+            </div>
+            <div class="bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <p class="text-gray-600 text-sm">Outstanding Balance</p>
+              <p id="balance" class="text-3xl font-extrabold mt-1">0</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Results -->
+        <section id="results-view" class="hidden">
+          <div class="bg-white rounded-2xl shadow p-6 border border-gray-100">
+            <div class="flex flex-col md:flex-row md:items-end gap-4 mb-6">
+              <div class="flex-1">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Select term</label>
+                <select id="term-select" class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500"></select>
+              </div>
+              <button id="print-results" class="print-hidden self-start md:self-auto bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2.5 rounded-lg">Print results</button>
+            </div>
+            <div id="results-container" class="overflow-x-auto"></div>
+          </div>
+        </section>
+
+        <!-- Profile -->
+        <section id="profile-view" class="hidden">
+          <form id="profile-form" class="bg-white rounded-2xl shadow p-6 border border-gray-100 space-y-5 max-w-2xl">
+            <div>
+              <label for="profile-name" class="block text-sm font-medium text-gray-700 mb-1">Full name</label>
+              <input id="profile-name" type="text" required class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label for="profile-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                <input id="profile-email" type="email" required class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+              </div>
+              <div>
+                <label for="profile-phone" class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
+                <input id="profile-phone" type="tel" required class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+              </div>
+            </div>
+            <div>
+              <label for="profile-address" class="block text-sm font-medium text-gray-700 mb-1">Address</label>
+              <textarea id="profile-address" rows="3" class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500"></textarea>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Program</label>
+                <input id="profile-program" disabled class="w-full bg-gray-50 rounded-lg border-gray-200" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Level</label>
+                <input id="profile-level" disabled class="w-full bg-gray-50 rounded-lg border-gray-200" />
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2.5 rounded-lg" type="submit">Save changes</button>
+              <p id="profile-status" class="text-sm text-green-700 hidden">Saved</p>
+            </div>
+          </form>
+        </section>
+
+        <!-- Registration -->
+        <section id="registration-view" class="hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold">Available courses</h3>
+                <span class="text-sm text-gray-500">Click to add</span>
+              </div>
+              <div id="available-courses" class="overflow-x-auto"></div>
+            </div>
+            <div class="bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold">My courses</h3>
+                <span class="text-sm text-gray-500">Click remove to drop</span>
+              </div>
+              <div id="registered-courses" class="overflow-x-auto"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Payments -->
+        <section id="payments-view" class="hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="lg:col-span-1 bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <h3 class="text-lg font-semibold mb-4">Record payment</h3>
+              <form id="payment-form" class="space-y-4">
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-1" for="payment-amount">Amount</label>
+                  <input id="payment-amount" type="number" min="1" step="0.01" required class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-1" for="payment-method">Method</label>
+                  <select id="payment-method" class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500">
+                    <option>Cash</option>
+                    <option>Card</option>
+                    <option>Bank Transfer</option>
+                    <option>Mobile Money</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-1" for="payment-note">Note</label>
+                  <input id="payment-note" type="text" placeholder="optional" class="w-full rounded-lg border-gray-300 focus:border-indigo-500 focus:ring-indigo-500" />
+                </div>
+                <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2.5 rounded-lg" type="submit">Add payment</button>
+              </form>
+            </div>
+            <div class="lg:col-span-2 bg-white rounded-2xl shadow p-6 border border-gray-100">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold">Payments history</h3>
+                <div class="text-sm text-gray-600">Total due: <span id="fees-due" class="font-semibold text-gray-900"></span> • Paid: <span id="fees-paid" class="font-semibold text-gray-900"></span> • Balance: <span id="fees-balance" class="font-semibold text-gray-900"></span></div>
+              </div>
+              <div id="payments-history" class="overflow-x-auto"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="print-hidden border-t border-gray-200 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-sm text-gray-600 flex items-center justify-between">
+      <p>&copy; 2025 The Amartey Foundation</p>
+      <a href="index.html" class="text-indigo-600 hover:text-indigo-700 font-medium">Back to Foundation site</a>
+    </div>
+  </footer>
+
+  <script src="student-portal.js"></script>
+</body>
+</html>
