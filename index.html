@@ -34,10 +34,7 @@
             <button id="mobile-menu-button" class="md:hidden focus:outline-none">
                 <svg class="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                </svg>
-            </button>
-
-            <!-- Desktop Navigation -->
+                      <!-- Desktop Navigation -->
             <nav id="main-nav" class="hidden md:flex space-x-8">
                 <a href="#home" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Home</a>
                 <a href="#about" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">About Us</a>
@@ -45,10 +42,8 @@
                 <a href="#programs" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Programs</a>
                 <a href="#team" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Our Team</a>
                 <a href="#contact" class="nav-link text-lg text-gray-700 hover:text-indigo-600 transition duration-300 ease-in-out rounded-md p-2">Contact</a>
-            </nav>
-        </div>
-
-        <!-- Mobile Menu (initially hidden) -->
+                <a href="student-portal.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition duration-300 ease-in-out font-medium">Student Portal</a>
+            </nav>rounded-md p-2">Contact</a>        <!-- Mobile Menu (initially hidden) -->
         <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 py-2 shadow-lg rounded-md mx-4">
             <a href="#home" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Home</a>
             <a href="#about" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">About Us</a>
@@ -56,6 +51,8 @@
             <a href="#programs" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Programs</a>
             <a href="#team" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Our Team</a>
             <a href="#contact" class="block px-6 py-2 text-lg text-gray-700 hover:bg-gray-100 nav-link">Contact</a>
+            <a href="student-portal.html" class="block px-6 py-2 text-lg text-white bg-indigo-600 hover:bg-indigo-700 font-medium">Student Portal</a>
+        </div>g-gray-100 nav-link">Contact</a>
         </div>
     </header>
 
@@ -153,14 +150,54 @@
                     <img src="https://placehold.co/400x250/6366F1/FFFFFF?text=Sustainability" alt="Sustainability Program" class="rounded-lg mb-4">
                     <h3 class="text-2xl font-semibold text-gray-800 mb-3">Sustainable Livelihoods</h3>
                     <p class="text-gray-700 leading-relaxed">
-                        Empowering communities with vocational training, entrepreneurship support, and sustainable agricultural practices.
+                        Empowering communities with vocational training, entrepreneurship support, and     <!-- Student Portal Section -->
+    <section id="student-portal-info" class="py-16 md:py-24 bg-white rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2 inline-block">Student Portal</h2>
+                    <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                        Access your academic information anytime, anywhere. Our student portal provides a seamless experience for checking results, viewing schedules, and managing your academic journey.
                     </p>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center text-gray-700">
+                            <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>View semester results and transcripts</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Check class schedules and attendance</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Access course materials and assignments</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <svg class="w-6 h-6 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Manage your profile and settings</span>
+                        </div>
+                    </div>
+                    <a href="student-portal.html" class="inline-block bg-indigo-600 text-white hover:bg-indigo-700 transition duration-300 ease-in-out font-bold py-3 px-8 rounded-lg shadow-md transform hover:scale-105">
+                        Access Student Portal →
+                    </a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/4F46E5/FFFFFF?text=Student+Portal" alt="Student Portal" class="rounded-xl shadow-lg transform transition duration-500 hover:scale-105">
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Our Team Section -->
+    <section id="team" class="py-16 md:py-24 bg-gradient-to-br from-indigo-50 to-blue-100 rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
     <section id="team" class="py-16 md:py-24 bg-gradient-to-br from-indigo-50 to-blue-100 rounded-xl shadow-lg mt-8 mx-auto max-w-7xl px-6">
         <div class="container mx-auto text-center">
             <h2 class="text-4xl font-bold text-gray-900 mb-12 border-b-4 border-indigo-500 pb-2 inline-block">Meet Our Dedicated Team</h2>
